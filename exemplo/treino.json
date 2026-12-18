@@ -1,0 +1,261 @@
+{
+ "bodyweight_kg": 73,
+ "entries": [
+  {
+   "date": "2026-11-24",
+   "lift": "snatch",
+   "weight_kg": 78,
+   "reps": 2,
+   "sets": 3,
+   "made": true,
+   "rpe": 7,
+   "technique": {
+    "setup": 4,
+    "pull": 4,
+    "turnover": 3,
+    "catch": 4,
+    "recovery": 4
+   },
+   "faults": []
+  },
+  {
+   "date": "2026-11-24",
+   "lift": "clean_jerk",
+   "weight_kg": 98,
+   "reps": 2,
+   "sets": 3,
+   "made": true,
+   "rpe": 7,
+   "technique": {
+    "setup": 4,
+    "pull": 4,
+    "turnover": 4,
+    "catch": 3,
+    "recovery": 4
+   },
+   "faults": [
+    "shallow_dip"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "lift": "snatch",
+   "weight_kg": 86,
+   "reps": 1,
+   "sets": 4,
+   "made": true,
+   "rpe": 8,
+   "technique": {
+    "setup": 4,
+    "pull": 3,
+    "turnover": 3,
+    "catch": 3,
+    "recovery": 4
+   },
+   "faults": [
+    "bar_away",
+    "early_arm_bend"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "lift": "front_squat",
+   "weight_kg": 118,
+   "reps": 3,
+   "sets": 4,
+   "made": true,
+   "rpe": 8,
+   "technique": {
+    "setup": 5,
+    "pull": 4,
+    "turnover": 4,
+    "catch": 4,
+    "recovery": 4
+   },
+   "faults": []
+  },
+  {
+   "date": "2026-12-01",
+   "lift": "snatch",
+   "weight_kg": 90,
+   "reps": 1,
+   "sets": 3,
+   "made": true,
+   "rpe": 8,
+   "technique": {
+    "setup": 4,
+    "pull": 4,
+    "turnover": 3,
+    "catch": 4,
+    "recovery": 4
+   },
+   "faults": [
+    "slow_turnover"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "lift": "clean_jerk",
+   "weight_kg": 108,
+   "reps": 1,
+   "sets": 3,
+   "made": true,
+   "rpe": 8,
+   "technique": {
+    "setup": 4,
+    "pull": 4,
+    "turnover": 4,
+    "catch": 3,
+    "recovery": 3
+   },
+   "faults": [
+    "split_short"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "lift": "power_snatch",
+   "weight_kg": 74,
+   "reps": 2,
+   "sets": 4,
+   "made": true,
+   "rpe": 7,
+   "technique": {
+    "setup": 4,
+    "pull": 4,
+    "turnover": 4,
+    "catch": 4,
+    "recovery": 5
+   },
+   "faults": []
+  },
+  {
+   "date": "2026-12-04",
+   "lift": "jerk",
+   "weight_kg": 112,
+   "reps": 1,
+   "sets": 3,
+   "made": true,
+   "rpe": 8,
+   "technique": {
+    "setup": 4,
+    "pull": 4,
+    "turnover": 4,
+    "catch": 4,
+    "recovery": 3
+   },
+   "faults": [
+    "press_out",
+    "shallow_dip"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "lift": "snatch",
+   "weight_kg": 94,
+   "reps": 1,
+   "sets": 2,
+   "made": true,
+   "rpe": 9,
+   "technique": {
+    "setup": 5,
+    "pull": 4,
+    "turnover": 4,
+    "catch": 4,
+    "recovery": 4
+   },
+   "faults": []
+  },
+  {
+   "date": "2026-12-08",
+   "lift": "snatch",
+   "weight_kg": 97,
+   "reps": 1,
+   "sets": 1,
+   "made": false,
+   "rpe": 10,
+   "technique": {
+    "setup": 4,
+    "pull": 3,
+    "turnover": 2,
+    "catch": 2,
+    "recovery": 3
+   },
+   "faults": [
+    "bar_away",
+    "forward_jump"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "lift": "clean_jerk",
+   "weight_kg": 116,
+   "reps": 1,
+   "sets": 2,
+   "made": true,
+   "rpe": 9,
+   "technique": {
+    "setup": 4,
+    "pull": 4,
+    "turnover": 4,
+    "catch": 4,
+    "recovery": 4
+   },
+   "faults": []
+  },
+  {
+   "date": "2026-12-11",
+   "lift": "clean_jerk",
+   "weight_kg": 120,
+   "reps": 1,
+   "sets": 1,
+   "made": false,
+   "rpe": 10,
+   "technique": {
+    "setup": 4,
+    "pull": 4,
+    "turnover": 3,
+    "catch": 3,
+    "recovery": 2
+   },
+   "faults": [
+    "split_short",
+    "press_out"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "lift": "snatch",
+   "weight_kg": 96,
+   "reps": 1,
+   "sets": 1,
+   "made": true,
+   "rpe": 9,
+   "technique": {
+    "setup": 5,
+    "pull": 5,
+    "turnover": 4,
+    "catch": 5,
+    "recovery": 5
+   },
+   "faults": []
+  },
+  {
+   "date": "2026-12-15",
+   "lift": "clean_jerk",
+   "weight_kg": 119,
+   "reps": 1,
+   "sets": 1,
+   "made": true,
+   "rpe": 9,
+   "technique": {
+    "setup": 5,
+    "pull": 4,
+    "turnover": 4,
+    "catch": 4,
+    "recovery": 4
+   },
+   "faults": []
+  }
+ ]
+}
